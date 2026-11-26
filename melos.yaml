@@ -1,0 +1,13 @@
+name: four_track_monorepo
+packages:
+  - packages/**
+  - apps/**
+
+scripts:
+  analyze:
+    run: melos exec -- "flutter analyze"
+    description: Run flutter analyze across all packages and apps.
+
+  test:
+    run: melos exec -- "flutter test"
+    description: Run flutter test across all packages and apps.

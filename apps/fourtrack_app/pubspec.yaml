@@ -1,0 +1,32 @@
+name: fourtrack_app
+description: "A minimalist analog-inspired 4-track Portastudio audio recorder."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  cupertino_icons: ^1.0.8
+
+  # Real Audio Recording & Playback
+  record: ^7.1.1
+  audioplayers: ^6.1.0
+  path_provider: ^2.1.5
+  permission_handler: ^11.3.1
+
+  # Monorepo Design System Package
+  fourtrack_ds:
+    path: ../../packages/fourtrack_ds
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
